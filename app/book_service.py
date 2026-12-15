@@ -19,3 +19,10 @@ def remove_book(book_title):
     b = [book for book in books if book.title == book_title]
     if b:
         books.remove(b[0])
+
+def update(b: Book):
+    book = [books for books in get_books() if books.title == b.title][0]
+
+    book.title = b.title
+    book.author = b.author
+    book.release_year = b.release_year

@@ -1,4 +1,4 @@
-from app.book_service import get_books, add_book, remove_book, get_book_by_title
+from app.book_service import get_books, add_book, remove_book, get_book_by_title, update
 from app.book import Book
 
 
@@ -11,7 +11,13 @@ def main():
     for book in books:
         print(book)
        
-    remove_book("a")
+    # remove_book("a")
+    # books = get_books()
+    # for book in books:
+    #     print(book)
+
+    update(Book("a","toto",1))
+
     books = get_books()
     for book in books:
         print(book)
