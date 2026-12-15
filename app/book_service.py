@@ -26,3 +26,6 @@ def update(b: Book):
     book.title = b.title
     book.author = b.author
     book.release_year = b.release_year
+    
+def truc():
+    print("Truc")
