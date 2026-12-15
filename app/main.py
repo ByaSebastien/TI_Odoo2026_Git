@@ -1,8 +1,12 @@
-from models.book import Book
+from app.book_service import get_books, add_book
+from app.book import Book
+
 
 def main():
-    book = Book("L'art de la guerre","Sun Tzu", 1)
-    print(book)
+    books = get_books()
+    add_book(Book("a","b",1))
+    for book in books:
+        print(book)
 
 if __name__ == "__main__":
     main()
