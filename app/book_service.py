@@ -12,3 +12,6 @@ def get_books():
 def add_book(book):
     books.append(book)
 
+def get_book_by_title(book_title):
+    return [book for book in get_books() if book.title == book_title]
+
