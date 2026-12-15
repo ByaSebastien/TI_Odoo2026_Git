@@ -9,9 +9,13 @@ books = [
 def get_books():
     return books
 
-def add_book(book):
-    books.append(book)
-
 def get_book_by_title(book_title):
     return [book for book in get_books() if book.title == book_title]
 
+def add_book(book):
+    books.append(book)
+
+def remove_book(book_title):
+    b = [book for book in books if book.title == book_title]
+    if b:
+        books.remove(b[0])
