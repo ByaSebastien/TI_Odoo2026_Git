@@ -12,3 +12,7 @@ def get_books():
 def add_book(book):
     books.append(book)
 
+def remove_book(book_title):
+    b = [book for book in books if book.title == book_title]
+    if b:
+        books.remove(b[0])
